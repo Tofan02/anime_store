@@ -1186,7 +1186,9 @@ Dr. Rin ni Kiitemite!;51;2.88;A1;0
 Dr. Slump ;74 + 1 Special;6.61;A4;0
 "Dr. Slump Movie 01; Arale-chan Hello! Fushigi Shima (Movie)";1;0.09;A3;0
 "Dr. Slump Movie 02; Hoyoyo! Uchuu Daibouken (Movie)";1;0.35;A3;0
+"Dr. Slump Movie 02; Hoyoyo! Uchuu Daibouken (Movie)";1;0.35;A4;0
 "Dr. Slump Movie 03; Arale-chan Hoyoyo! Sekai Isshuu Dai Race (Movie)";1;0.23;A3;0
+"Dr. Slump Movie 04; Arale-chan Hoyoyo! Nanaba Shiro no Hihou (Movie)";1;0.22;A4;0
 Dr. Stone BD;24;13.71;A3;0
 Dr. Stone Science Future;12;3.76;A4;0
 "Dr. Stone; New World BD";11;7.06;A3;0
@@ -1220,6 +1222,7 @@ Dragon Ball Z;291;15.8;A1;0
 "Dragon Ball Z Movie 14; Kami to Kami BD (Movie)";1;0.71;A1;0
 "Dragon Ball Z Movie 15; Fukkatsu no F BD (Movie)";1;0.71;A1;0
 "Dragon Ball Z; Atsumare! Gokuu World (OVA)";1;0.08;A4;0
+"Dragon Ball Z; Summer Vacation Special (Special)";1;0.21;A4;0
 Dragon Collection;51;2.67;A1;0
 Dragon Crisis! BD;12;2.85;A1;0
 Dragon Half;2;0.14;A1;0
@@ -2015,6 +2018,7 @@ Hyakuren no Haou to Seiyaku no Valkyria;12;1.44;A2;0
 Hybrid Child;4;0.33;A2;0
 Hyouka BD;23;8.49;A2;0
 Hyouken no Majutsushi ga Sekai wo Suberu;12;3.49;A2;0
+Hyouken no Majutsushi ga Sekai wo Suberu II;12;3.13;A4;0
 "Hypnosis Mic; Division Rap Battle - Rhyme Anima";13;3.68;A2;0
 "Hypnosis Mic; Division Rap Battle - Rhyme Anima +";13;4.21;A3;0
 I Byeol-e Pil-yohan (ONA);1;1.81;A4;0
@@ -2232,6 +2236,7 @@ Juubee Ninpuuchou (Movie);1;0.39;A2;0
 "Juubee-chan; Lovely Gantai no Himitsu";13;0.69;A2;0
 Juuni Kokuki BD;45;7.17;A2;0
 Juuni Taisen;12;1.6;A2;0
+Juuou Mujin Dandivine;12;3.13;A4;0
 Juuou Mujin no Fafnir BD;12;3.12;A2;0
 Juushinki Pandora;26;6.2;A2;0
 K BD;13;3;A2;0
@@ -2507,6 +2512,7 @@ Kijin Gentoushou;24;5.25;A4;0
 Kikaider 01 The Animation;4;0.36;A4;0
 Kikaijikake no Marie ;12;2.27;A4;0
 Kikansha no Mahou wa Tokubetsu desu;12;3.4;A3;0
+Kikansha no Mahou wa Tokubetsu desu 2nd Season;12;3.41;A4;0
 Kikou Souseiki Mospeada;26;3.18;A2;0
 Kikoushi Enma;4;0.29;A3;0
 Kill Ao ;12;3.14;A4;0
@@ -2670,6 +2676,7 @@ Kono Yo no Hate de Koi wo Utau Shoujo YU-NO BD;27;6.83;A2;0
 Konohana Kitan BD;12;3.95;A2;0
 Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu BD;12;6.9;A4;0
 Koori no Jouheki ;14;3.78;A4;0
+Koori no Jouheki 2nd Season;13;2.99;A4;0
 Koori Zokusei Danshi to Cool na Douryou Joshi BD;12;5.44;A4;0
 Kore ga Watashi no Goshujinsama;12;1.56;A2;0
 Kore Kaite Shine;12;3.59;A4;0
@@ -4087,6 +4094,7 @@ Saredo Tsumibito wa Ryuu to Odoru;12;1.31;A2;0
 "Sarusuberi; Miss Hokusai (Movie)";1;0.22;A2;0
 Sasaki to Miyano;13;1.4;A2;0
 Sasaki to Pii-chan;12;3.81;A3;0
+Sasaki to Pii-chan Season 2;12;2.64;A4;0
 Sasameki Koto;13;0.73;A2;0
 Sasami-san@Ganbaranai BD;12;1.41;A2;0
 Sasayaku You ni Koi wo Utau;12;4.02;A4;0
@@ -4155,6 +4163,7 @@ Sekai de Ichiban Tsuyoku Naritai! BD;12;1.22;A2;0
 Sekai no Yami Zukan;13;0.69;A2;0
 Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru BD;12;4.88;A2;0
 "Sekai Saikyou no Kouei; Meikyuukoku no Shinjin Tansakusha";12;2.09;A4;0
+Sekai Saikyou no Majo, Hajimemashita;12;3.89;A4;0
 "Sekai Seifuku; Bouryaku no Zvezda";13;1.85;A2;0
 Sekaiichi Hatsukoi;12;0.84;A2;0
 Sekaiichi Hatsukoi 2;12;0.86;A2;0
@@ -4277,6 +4286,7 @@ Shin Tenchi Muyou!;26;1.25;A2;0
 Shin Tennis no Ouji-sama;13;0.96;A1;0
 Shin Tennis no Ouji-sama OVA vs. Genius 10;10;0.94;A1;0
 "Shin Tennis no Ouji-sama; U-17 World Cup";13;1.13;A1;0
+"Shin Tennis no Oujisama; U-17 World Cup - Kesshou Member Ketteisen";13;3.01;A4;0
 "Shin Tennis no Oujisama; U-17 World Cup Semifinal";13;2.42;A4;0
 "Shinchou Yuusha; Kono Yuusha ga Ore Tueee Kuse ni Shinchou Sugiru BD";12;5.62;A2;0
 Shine Post BD;12;5.24;A3;0
@@ -4734,6 +4744,7 @@ Terra Formars BD;13;3.18;A3;0
 Terra Live ;8;0.72;A4;0
 Tesla Note;13;3.08;A3;0
 Tetsunabe no Jan!;12;2.99;A4;0
+Tetsuryou! Meet with Tetsudou Musume;12;3.35;A4;0
 Tetsuwan Birdy Decode;14;0.62;A3;0
 "Tetsuwan Birdy Decode;02";12;0.63;A3;0
 Texhnolyze;22;1.26;A3;0
@@ -4926,6 +4937,7 @@ Tsue to Tsurugi no Wistoria Season 2 ;13;4.44;A4;0
 Tsugu Tsugumomo BD;12;5.02;A3;0
 Tsugumomo BD;13;2.1;A3;0
 Tsuihou sareta Cheat Fuyo Majutsushi wa;12;3.26;A4;0
+Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru;26;16.19;A4;0
 Tsuihousha Shokudou e Youkoso!;12;2.88;A4;0
 Tsuki ga Kirei BD;13;2.55;A3;0
 Tsuki ga Michibiku Isekai Douchuu 2nd Season BD;25;11.2;A4;0
